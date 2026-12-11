@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fcc345c8933e10946a6b5d62cfc40c9f, type: 3}
+  m_Name: LootConfig
+  m_EditorClassIdentifier: AlDana.Runtime::AlDana.LootConfig
+  sourcePath: Tools/data/loot.json
+  sourceHash: 2f0f46725934
+  rows:
+  - zone: 0
+    empty: 50
+    small: 45
+    large: 5
+    rare: 0
+  - zone: 1
+    empty: 35
+    small: 40
+    large: 22
+    rare: 3
+  - zone: 2
+    empty: 20
+    small: 20
+    large: 40
+    rare: 20

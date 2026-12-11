@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 47bf5b7d87b630f4e9067b9f679a72f9, type: 3}
+  m_Name: TipsConfig
+  m_EditorClassIdentifier: AlDana.Runtime::AlDana.TipsConfig
+  sourcePath: Tools/data/tips.json
+  sourceHash: e588305970b7
+  tips:
+  - id: tip_first_dive
+    trigger: firstDive
+    keyboard: Swim with WASD or the arrows. Watch your breath!
+    gamepad: Swim with the left stick. Watch your breath!
+  - id: tip_kick
+    trigger: firstDive+8s
+    keyboard: 'Press Space to kick: a quick burst of speed.'
+    gamepad: 'Press A to kick: a quick burst of speed.'
+  - id: tip_first_oyster
+    trigger: firstOysterNear
+    keyboard: Touch an oyster to open it. Pearls go in your dayyin.
+    gamepad: Touch an oyster to open it. Pearls go in your dayyin.
+  - id: tip_basket_full
+    trigger: basketFull
+    keyboard: Basket full! Surface at the ladder to sell.
+    gamepad: Basket full! Surface at the ladder to sell.
+  - id: tip_low_breath
+    trigger: lowBreath
+    keyboard: Low breath! Swim up to the surface now.
+    gamepad: Low breath! Swim up to the surface now.
+  - id: tip_first_jellyfish
+    trigger: firstJellyfishOnScreen
+    keyboard: Jellyfish stings steal breath. Swim around them.
+    gamepad: Jellyfish stings steal breath. Swim around them.
+  - id: tip_enter_deep
+    trigger: enterDeep
+    keyboard: The Deep drains breath twice as fast. Kick from sharks!
+    gamepad: The Deep drains breath twice as fast. Kick from sharks!
+  - id: tip_first_vent
+    trigger: firstVentOnScreen
+    keyboard: Air vent! Touch the bubbles to refill some breath.
+    gamepad: Air vent! Touch the bubbles to refill some breath.

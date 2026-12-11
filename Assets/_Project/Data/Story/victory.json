@@ -1,0 +1,116 @@
+{
+  "id": "victory",
+  "skippable": true,
+  "music": "mus_sting_victory",
+  "totalDuration": 12.0,
+  "panels": [
+    {
+      "id": "p01",
+      "art": "art/story/victory_01.svg",
+      "duration": 4.0,
+      "camera": {
+        "from": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "to": [
+          0.0,
+          -0.02,
+          1.08
+        ],
+        "ease": "inOut"
+      },
+      "layers": [
+        {
+          "group": "bg",
+          "parallax": 0.3
+        },
+        {
+          "group": "chars",
+          "parallax": 1.0
+        },
+        {
+          "group": "fg",
+          "parallax": 1.4
+        }
+      ],
+      "text": "Saad rises from the deep with Al-Dana.",
+      "transitionOut": "fade",
+      "textId": "story.victory.p01"
+    },
+    {
+      "id": "p02",
+      "art": "art/story/victory_02.svg",
+      "duration": 4.0,
+      "camera": {
+        "from": [
+          0.02,
+          0.0,
+          1.0
+        ],
+        "to": [
+          -0.02,
+          0.0,
+          1.05
+        ],
+        "ease": "inOut"
+      },
+      "layers": [
+        {
+          "group": "bg",
+          "parallax": 0.3
+        },
+        {
+          "group": "chars",
+          "parallax": 1.0
+        },
+        {
+          "group": "fg",
+          "parallax": 1.4
+        }
+      ],
+      "text": "The crew cheers across the water.",
+      "transitionOut": "fade",
+      "textId": "story.victory.p02"
+    },
+    {
+      "id": "p03",
+      "art": "art/story/victory_03.svg",
+      "duration": 4.0,
+      "camera": {
+        "from": [
+          0.0,
+          0.0,
+          1.06
+        ],
+        "to": [
+          0.0,
+          -0.03,
+          1.12
+        ],
+        "ease": "inOut"
+      },
+      "layers": [
+        {
+          "group": "bg",
+          "parallax": 0.3
+        },
+        {
+          "group": "chars",
+          "parallax": 1.0
+        },
+        {
+          "group": "fg",
+          "parallax": 1.4
+        }
+      ],
+      "text": "In the evening light, the tawwash holds Al-Dana high.",
+      "transitionOut": "fade",
+      "textId": "story.victory.p03"
+    }
+  ],
+  "notes": "Text appears 0.4 s after the panel starts and fades with it; Skip with Space, Enter, Esc or the South button.",
+  "version": 2,
+  "textNote": "text is the English line; textId is the key in P7 specs/localization/strings.json (Arabic under \"ar\"). The art has no text, so both languages use the same panels."
+}

@@ -1,0 +1,61 @@
+{
+ "rig": "shark",
+ "source": "shark.svg",
+ "ppu": 200,
+ "canvas": [
+  3.4,
+  1.6
+ ],
+ "parts": [
+  {
+   "name": "fin_dorsal",
+   "parent": "body",
+   "pivot": [
+    -0.02,
+    0.27
+   ],
+   "z": 1,
+   "sprite": "shark_fin_dorsal"
+  },
+  {
+   "name": "tail",
+   "parent": "body",
+   "pivot": [
+    1.16,
+    -0.03
+   ],
+   "z": 1,
+   "sprite": "shark_tail"
+  },
+  {
+   "name": "body",
+   "parent": "",
+   "pivot": [
+    0.0,
+    -0.0
+   ],
+   "z": 2,
+   "sprite": "shark_body"
+  },
+  {
+   "name": "jaw",
+   "parent": "body",
+   "pivot": [
+    -1.12,
+    -0.15
+   ],
+   "z": 3,
+   "sprite": "shark_jaw"
+  }
+ ],
+ "locators": [
+  {
+   "name": "mouth",
+   "part": "",
+   "pos": [
+    -1.5,
+    -0.1
+   ]
+  }
+ ]
+}

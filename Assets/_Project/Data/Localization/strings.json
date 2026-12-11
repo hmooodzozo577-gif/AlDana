@@ -1,0 +1,546 @@
+{
+  "lang.english": {
+    "en": "English",
+    "ar": "English"
+  },
+  "lang.arabic": {
+    "en": "Arabic",
+    "ar": "العربية"
+  },
+  "settings.language": {
+    "en": "Language",
+    "ar": "اللغة"
+  },
+  "menu.play": {
+    "en": "PLAY",
+    "ar": "العب"
+  },
+  "menu.how_to_play": {
+    "en": "HOW TO PLAY",
+    "ar": "طريقة اللعب"
+  },
+  "menu.settings": {
+    "en": "SETTINGS",
+    "ar": "الإعدادات"
+  },
+  "menu.credits": {
+    "en": "CREDITS",
+    "ar": "فريق العمل"
+  },
+  "menu.quit": {
+    "en": "QUIT",
+    "ar": "خروج"
+  },
+  "menu.best_score": {
+    "en": "BEST SCORE  {0}",
+    "ar": "أفضل نتيجة  {0}"
+  },
+  "menu.tagline": {
+    "en": "One breath. One sea. One legendary pearl.",
+    "ar": "شهيق واحد. بحر واحد. لؤلؤة أسطورية واحدة."
+  },
+  "menu.wordmark": {
+    "en": "AL-DANA",
+    "ar": "الدانة"
+  },
+  "menu.subtitle": {
+    "en": "THE PEARL DIVER",
+    "ar": "غواص اللؤلؤ"
+  },
+  "common.back": {
+    "en": "BACK",
+    "ar": "رجوع"
+  },
+  "common.main_menu": {
+    "en": "MAIN MENU",
+    "ar": "القائمة الرئيسية"
+  },
+  "howto.title": {
+    "en": "HOW TO PLAY",
+    "ar": "طريقة اللعب"
+  },
+  "howto.card1.title": {
+    "en": "CONTROLS",
+    "ar": "التحكم"
+  },
+  "howto.card1.body": {
+    "en": "Swim in 8 directions with <b>WASD</b>, the <b>arrow keys</b> or the <b>left stick</b>.\n\n<b>Kick</b> with <b>Space</b> or <b>A</b>: a short burst of speed that costs {kick_cost} s of breath.\n\n<b>Pause</b> with <b>Esc</b> or <b>Start</b>.\n\nOysters, air vents and the giant clam open when you touch them.",
+    "ar": "اسبح في 8 اتجاهات بمفاتيح <b>WASD</b> أو <b>الأسهم</b> أو <b>العصا اليسرى</b>.\n\n<b>اركل</b> بمفتاح <b>Space</b> أو زر <b>A</b>: اندفاعة قصيرة تكلفك {kick_cost} ثانية من النفس.\n\n<b>الإيقاف المؤقت</b> بمفتاح <b>Esc</b> أو زر <b>Start</b>.\n\nالمحار وفتحات الهواء والمحارة العملاقة تنفتح حين تلمسها."
+  },
+  "howto.card2.title": {
+    "en": "BREATH AND ZONES",
+    "ar": "النفس والأعماق"
+  },
+  "howto.card2.body": {
+    "en": "You dive on one breath of {breath_base} s. It drains faster the deeper you go:\nShallows {mult_shallows} · Middle {mult_middle} · Deep {mult_deep}.\n\nSurface to breathe again. Below {warn_pct} the bar flashes red and your heart pounds.\n\nIf your breath runs out, or the shark bites, you faint: the saib (the crewman on the rope) pulls you up, your basket is emptied and you lose a life.",
+    "ar": "تغوص بنفس واحد مدته {breath_base} ثانية، وينفد أسرع كلما نزلت:\nالضحل {mult_shallows} · الوسط {mult_middle} · الأعماق {mult_deep}.\n\nاصعد إلى السطح لتتنفس. تحت {warn_pct} يومض الشريط بالأحمر وينبض قلبك بقوة.\n\nإن نفد نفسك أو عضك القرش يغمى عليك: يرفعك السيب (البحار الذي يسحبك بالحبل)، وتفرغ سلتك، وتخسر حياة."
+  },
+  "howto.card3.title": {
+    "en": "MARKET AND GOAL",
+    "ar": "السوق والهدف"
+  },
+  "howto.card3.body": {
+    "en": "Surface by the dhow's ladder to sell your pearls to the tawwash (the pearl merchant): small {small}, large {large}, rare {rare} rupees.\n\nBuy <b>Lungs</b>, <b>Dayyin</b> (basket) and <b>Swimming</b> upgrades to dive deeper.\n\nCarry <b>Al-Dana</b> from the giant clam in the Deep back to the dhow to win. Your season ends after {lives} faints.",
+    "ar": "اصعد عند سلم السفينة لتبيع لؤلؤك للطواش (تاجر اللؤلؤ): الصغيرة {small}، والكبيرة {large}، والنادرة {rare} روبية.\n\nاشتر تطويرات <b>الرئتين</b> و<b>الديين</b> (السلة) و<b>السباحة</b> لتغوص أعمق.\n\nاحمل <b>الدانة</b> من المحارة العملاقة في الأعماق إلى السفينة لتفوز. ينتهي موسمك بعد {lives} إغماءات."
+  },
+  "settings.title": {
+    "en": "SETTINGS",
+    "ar": "الإعدادات"
+  },
+  "settings.master": {
+    "en": "Master volume",
+    "ar": "مستوى الصوت العام"
+  },
+  "settings.music": {
+    "en": "Music volume",
+    "ar": "صوت الموسيقى"
+  },
+  "settings.sfx": {
+    "en": "SFX volume",
+    "ar": "صوت المؤثرات"
+  },
+  "settings.fullscreen": {
+    "en": "Fullscreen",
+    "ar": "ملء الشاشة"
+  },
+  "settings.resolution": {
+    "en": "Resolution",
+    "ar": "دقة الشاشة"
+  },
+  "settings.tips": {
+    "en": "Show tips",
+    "ar": "عرض النصائح"
+  },
+  "credits.title": {
+    "en": "CREDITS",
+    "ar": "فريق العمل"
+  },
+  "credits.body": {
+    "en": "<color=#FFD166><b>PRODUCED AND DEVELOPED BY</b></color>\n{team}\n\n<color=#FFD166><b>MADE WITH</b></color>\n{tools}\n\n<color=#FFD166><b>ART, MUSIC AND SOUND</b></color>\nAll art, animation, music and sound effects are original to this project.\nMusic and sounds are synthesised from the project's own recipes.\n\n<color=#FFD166><b>LICENCES</b></color>\n{licences}\n\n<color=#FFD166><b>WITH RESPECT</b></color>\nTo the pearl divers of the Arabian Gulf, whose hard and dangerous work this game honours.",
+    "ar": "<color=#FFD166><b>إنتاج وتطوير</b></color>\n{team}\n\n<color=#FFD166><b>صنعت باستخدام</b></color>\n{tools}\n\n<color=#FFD166><b>الرسوم والموسيقى والصوت</b></color>\nكل الرسوم والحركة والموسيقى والمؤثرات الصوتية أصلية وصنعت لهذا المشروع.\nالموسيقى والأصوات مولدة من وصفات المشروع نفسه.\n\n<color=#FFD166><b>التراخيص</b></color>\n{licences}\n\n<color=#FFD166><b>تقدير واحترام</b></color>\nإلى غواصي اللؤلؤ في الخليج العربي، تكريما لعملهم الشاق والخطر."
+  },
+  "end.victory_title": {
+    "en": "AL-DANA!",
+    "ar": "الدانة!"
+  },
+  "end.gameover_title": {
+    "en": "THE SEASON ENDS",
+    "ar": "انتهى الموسم"
+  },
+  "end.play_again": {
+    "en": "PLAY AGAIN",
+    "ar": "العب مرة أخرى"
+  },
+  "end.retry": {
+    "en": "RETRY",
+    "ar": "أعد المحاولة"
+  },
+  "end.score": {
+    "en": "SCORE  {0}",
+    "ar": "النتيجة  {0}"
+  },
+  "end.best": {
+    "en": "BEST  {0}",
+    "ar": "الأفضل  {0}"
+  },
+  "end.new_best": {
+    "en": "NEW BEST!  {0}",
+    "ar": "رقم قياسي جديد!  {0}"
+  },
+  "end.no_results": {
+    "en": "No run results.",
+    "ar": "لا توجد نتائج لهذه الجولة."
+  },
+  "end.stat_time": {
+    "en": "Time  {0}",
+    "ar": "الوقت  {0}"
+  },
+  "end.stat_pearls": {
+    "en": "Pearls found  small {0}  ·  large {1}  ·  rare {2}",
+    "ar": "اللؤلؤ  صغيرة {0}  ·  كبيرة {1}  ·  نادرة {2}"
+  },
+  "end.stat_deepest": {
+    "en": "Deepest dive  {0} m",
+    "ar": "أعمق غوصة  {0} م"
+  },
+  "end.stat_faints": {
+    "en": "Faints  {0}",
+    "ar": "الإغماءات  {0}"
+  },
+  "end.stat_rupees": {
+    "en": "Rupees earned  {0}",
+    "ar": "الروبيات المكتسبة  {0}"
+  },
+  "end.stat_lives": {
+    "en": "Lives left  {0}",
+    "ar": "الأرواح المتبقية  {0}"
+  },
+  "end.stat_dana": {
+    "en": "Al-Dana delivered",
+    "ar": "أوصلت الدانة"
+  },
+  "pause.title": {
+    "en": "PAUSED",
+    "ar": "إيقاف مؤقت"
+  },
+  "pause.resume": {
+    "en": "RESUME",
+    "ar": "متابعة"
+  },
+  "pause.restart": {
+    "en": "RESTART",
+    "ar": "إعادة البدء"
+  },
+  "hud.breath": {
+    "en": "BREATH",
+    "ar": "النفس"
+  },
+  "hud.kick": {
+    "en": "KICK  {0}",
+    "ar": "ركلة  {0}"
+  },
+  "hud.boat": {
+    "en": "BOAT",
+    "ar": "السفينة"
+  },
+  "hud.metres": {
+    "en": "{0} m",
+    "ar": "{0} م"
+  },
+  "hud.zone_depth": {
+    "en": "{0}  <size=70%>{1} m</size>",
+    "ar": "{0}  <size=70%>{1} م</size>"
+  },
+  "hud.carrying_dana": {
+    "en": "+ AL-DANA",
+    "ar": "+ الدانة"
+  },
+  "zone.shallows": {
+    "en": "SHALLOWS",
+    "ar": "الضحل"
+  },
+  "zone.middle": {
+    "en": "MIDDLE",
+    "ar": "الوسط"
+  },
+  "zone.deep": {
+    "en": "DEEP",
+    "ar": "الأعماق"
+  },
+  "boat.title": {
+    "en": "THE DHOW",
+    "ar": "السفينة"
+  },
+  "boat.sold_to": {
+    "en": "SOLD TO THE MERCHANT",
+    "ar": "بعت للتاجر"
+  },
+  "boat.selling": {
+    "en": "Selling… +{0}",
+    "ar": "جار البيع… +{0}"
+  },
+  "boat.this_trip": {
+    "en": "This trip: +{0} rupees",
+    "ar": "هذه الرحلة: +{0} روبية"
+  },
+  "boat.lives": {
+    "en": "Lives  {0} / {1}",
+    "ar": "الأرواح  {0} / {1}"
+  },
+  "boat.best": {
+    "en": "Best score  {0}",
+    "ar": "أفضل نتيجة  {0}"
+  },
+  "boat.dive": {
+    "en": "DIVE",
+    "ar": "غوص"
+  },
+  "boat.dive_hint": {
+    "en": "Space / Enter",
+    "ar": "Space / Enter"
+  },
+  "boat.max": {
+    "en": "MAX",
+    "ar": "الأقصى"
+  },
+  "boat.maxed": {
+    "en": "MAXED",
+    "ar": "مكتمل"
+  },
+  "boat.buy": {
+    "en": "BUY",
+    "ar": "شراء"
+  },
+  "boat.price": {
+    "en": "{0} rupees",
+    "ar": "{0} روبية"
+  },
+  "boat.victory": {
+    "en": "AL-DANA!\n<size=50%>The crew cheers. The legendary pearl is yours.</size>",
+    "ar": "الدانة!\n<size=50%>البحارة يهتفون. اللؤلؤة الأسطورية لك.</size>"
+  },
+  "upgrade.lungs.name": {
+    "en": "Lungs",
+    "ar": "الرئتان"
+  },
+  "upgrade.lungs.effect": {
+    "en": "Max breath",
+    "ar": "مدة النفس"
+  },
+  "upgrade.lungs.description": {
+    "en": "Hold your breath longer.",
+    "ar": "احبس نفسك مدة أطول."
+  },
+  "upgrade.dayyin.name": {
+    "en": "Dayyin",
+    "ar": "الديين"
+  },
+  "upgrade.dayyin.effect": {
+    "en": "Basket capacity",
+    "ar": "سعة السلة"
+  },
+  "upgrade.dayyin.description": {
+    "en": "The dayyin is your pearl basket: a bigger one holds more pearls.",
+    "ar": "الديين سلة اللؤلؤ: سلة أكبر تتسع للؤلؤ أكثر."
+  },
+  "upgrade.swimming.name": {
+    "en": "Swimming",
+    "ar": "السباحة"
+  },
+  "upgrade.swimming.effect": {
+    "en": "Swim speed",
+    "ar": "سرعة السباحة"
+  },
+  "upgrade.swimming.description": {
+    "en": "Swim faster on every dive.",
+    "ar": "اسبح أسرع في كل غوصة."
+  },
+  "popup.empty": {
+    "en": "Empty",
+    "ar": "فارغة"
+  },
+  "popup.basket_full": {
+    "en": "Basket full",
+    "ar": "السلة ممتلئة"
+  },
+  "popup.sting": {
+    "en": "Sting!",
+    "ar": "لسعة!"
+  },
+  "popup.breath_restored": {
+    "en": "Breath restored",
+    "ar": "تجدد النفس"
+  },
+  "popup.al_dana": {
+    "en": "AL-DANA!",
+    "ar": "الدانة!"
+  },
+  "popup.pearl": {
+    "en": "+ {0}",
+    "ar": "+ {0}"
+  },
+  "pearl.small": {
+    "en": "Small pearl",
+    "ar": "لؤلؤة صغيرة"
+  },
+  "pearl.large": {
+    "en": "Large pearl",
+    "ar": "لؤلؤة كبيرة"
+  },
+  "pearl.rare": {
+    "en": "Rare pearl",
+    "ar": "لؤلؤة نادرة"
+  },
+  "faint.line": {
+    "en": "The crew pulls you up by the rope…",
+    "ar": "البحار يسحبك بالحبل إلى الأعلى…"
+  },
+  "story.skip": {
+    "en": "{0}  Skip",
+    "ar": "{0}  تخطي"
+  },
+  "story.intro.p01": {
+    "en": "The pearling fleet leaves the coast at dawn.",
+    "ar": "أسطول الغوص يغادر الساحل مع الفجر."
+  },
+  "story.intro.p02": {
+    "en": "Saad's first season, with the nokhada (the captain) and the saib (the crewman on the rope).",
+    "ar": "أول موسم لسعد، مع النوخذة (قائد السفينة) والسيب (البحار الذي يسحبه بالحبل)."
+  },
+  "story.intro.p03": {
+    "en": "Old divers tell of Al-Dana, the legendary pearl glowing in the deep.",
+    "ar": "يحكي الغواصون القدامى عن الدانة، اللؤلؤة الأسطورية التي تتوهج في الأعماق."
+  },
+  "story.intro.p04": {
+    "en": "Saad fits his fattam, the nose clip. One breath. One sea.",
+    "ar": "يضع سعد الفطام، مشبك الأنف. شهيق واحد. بحر واحد."
+  },
+  "story.intro.p05": {
+    "en": "One breath. One sea. One legendary pearl.",
+    "ar": "شهيق واحد. بحر واحد. لؤلؤة أسطورية واحدة."
+  },
+  "story.victory.p01": {
+    "en": "Saad rises from the deep with Al-Dana.",
+    "ar": "يصعد سعد من الأعماق ومعه الدانة."
+  },
+  "story.victory.p02": {
+    "en": "The crew cheers across the water.",
+    "ar": "يهتف البحارة فوق الماء."
+  },
+  "story.victory.p03": {
+    "en": "In the evening light, the tawwash, the pearl merchant, holds Al-Dana high.",
+    "ar": "في ضوء المساء، يرفع الطواش، تاجر اللؤلؤ، الدانة عاليا."
+  },
+  "tip.first_dive.keyboard": {
+    "en": "Swim with WASD or the arrows. Watch your breath!",
+    "ar": "اسبح بمفاتيح WASD أو الأسهم. راقب شريط النفس!"
+  },
+  "tip.first_dive.gamepad": {
+    "en": "Swim with the left stick. Watch your breath!",
+    "ar": "اسبح بالعصا اليسرى. راقب شريط النفس!"
+  },
+  "tip.kick.keyboard": {
+    "en": "Press Space to kick: a quick burst of speed.",
+    "ar": "اضغط Space للركلة: اندفاعة سريعة."
+  },
+  "tip.kick.gamepad": {
+    "en": "Press A to kick: a quick burst of speed.",
+    "ar": "اضغط A للركلة: اندفاعة سريعة."
+  },
+  "tip.first_oyster.keyboard": {
+    "en": "Touch an oyster to open it. Pearls go in your basket.",
+    "ar": "المس المحارة لتفتحها. يذهب اللؤلؤ إلى سلتك."
+  },
+  "tip.first_oyster.gamepad": {
+    "en": "Touch an oyster to open it. Pearls go in your basket.",
+    "ar": "المس المحارة لتفتحها. يذهب اللؤلؤ إلى سلتك."
+  },
+  "tip.basket_full.keyboard": {
+    "en": "Basket full! Surface at the ladder to sell.",
+    "ar": "السلة ممتلئة! اصعد عند السلم لتبيع."
+  },
+  "tip.basket_full.gamepad": {
+    "en": "Basket full! Surface at the ladder to sell.",
+    "ar": "السلة ممتلئة! اصعد عند السلم لتبيع."
+  },
+  "tip.low_breath.keyboard": {
+    "en": "Low breath! Swim up to the surface now.",
+    "ar": "النفس ينفد! اصعد إلى السطح الآن."
+  },
+  "tip.low_breath.gamepad": {
+    "en": "Low breath! Swim up to the surface now.",
+    "ar": "النفس ينفد! اصعد إلى السطح الآن."
+  },
+  "tip.first_jellyfish.keyboard": {
+    "en": "Jellyfish stings steal breath. Swim around them.",
+    "ar": "لسعات قناديل البحر تسرق النفس. ابتعد عنها."
+  },
+  "tip.first_jellyfish.gamepad": {
+    "en": "Jellyfish stings steal breath. Swim around them.",
+    "ar": "لسعات قناديل البحر تسرق النفس. ابتعد عنها."
+  },
+  "tip.enter_deep.keyboard": {
+    "en": "The Deep drains breath twice as fast. Kick from sharks!",
+    "ar": "الأعماق تستنزف النفس بضعف السرعة. اركل لتهرب من القرش!"
+  },
+  "tip.enter_deep.gamepad": {
+    "en": "The Deep drains breath twice as fast. Kick from sharks!",
+    "ar": "الأعماق تستنزف النفس بضعف السرعة. اركل لتهرب من القرش!"
+  },
+  "tip.first_vent.keyboard": {
+    "en": "Air vent! Touch the bubbles to refill some breath.",
+    "ar": "فتحة هواء! المس الفقاعات لتستعيد بعض النفس."
+  },
+  "tip.first_vent.gamepad": {
+    "en": "Air vent! Touch the bubbles to refill some breath.",
+    "ar": "فتحة هواء! المس الفقاعات لتستعيد بعض النفس."
+  },
+  "key.space": {
+    "en": "Space",
+    "ar": "Space"
+  },
+  "key.esc": {
+    "en": "Esc",
+    "ar": "Esc"
+  },
+  "key.pad_south": {
+    "en": "A",
+    "ar": "A"
+  },
+  "key.pad_start": {
+    "en": "Start",
+    "ar": "Start"
+  },
+  "unit.s": {
+    "en": "{0} s",
+    "ar": "{0} ث"
+  },
+  "unit.pearls": {
+    "en": "{0} pearls",
+    "ar": "{0} لآلئ"
+  },
+  "unit.speed": {
+    "en": "×{0}",
+    "ar": "×{0}"
+  },
+  "boat.value_change": {
+    "en": "{0} → {1}",
+    "ar": "{0} ← {1}"
+  },
+  "boat.sold_count": {
+    "en": "× {0}",
+    "ar": "× {0}"
+  },
+  "boat.not_enough": {
+    "en": "Not enough rupees",
+    "ar": "الروبيات لا تكفي"
+  },
+  "hud.rupees": {
+    "en": "RUPEES",
+    "ar": "روبية"
+  },
+  "hud.basket": {
+    "en": "BASKET",
+    "ar": "السلة"
+  },
+  "hud.basket_count": {
+    "en": "{0} / {1}",
+    "ar": "{0} / {1}"
+  },
+  "hud.gauge_top": {
+    "en": "0 m",
+    "ar": "0 م"
+  },
+  "hud.gauge_bottom": {
+    "en": "80 m",
+    "ar": "80 م"
+  },
+  "menu.hint_select": {
+    "en": "Select",
+    "ar": "اختيار"
+  },
+  "menu.hint_back": {
+    "en": "Back",
+    "ar": "رجوع"
+  },
+  "credits.tools.synth": {
+    "en": "Python (numpy) sound synthesis · Microsoft Edge (SVG rasterising)",
+    "ar": "توليد الأصوات بلغة Python (numpy) · تحويل رسوم SVG بمتصفح Microsoft Edge"
+  },
+  "credits.licence.art.item": {
+    "en": "Art, animation, music and sound effects",
+    "ar": "الرسوم والحركة والموسيقى والمؤثرات الصوتية"
+  },
+  "credits.licence.art.licence": {
+    "en": "Original work by Mohammed Ziyad",
+    "ar": "عمل أصلي من محمد زياد"
+  },
+  "credits.licence.fonts.item": {
+    "en": "Readex Pro AD and Amiri fonts",
+    "ar": "خطوط Readex Pro AD و Amiri"
+  },
+  "level.name": {
+    "en": "The Pearl Banks",
+    "ar": "هيرات اللؤلؤ"
+  }
+}

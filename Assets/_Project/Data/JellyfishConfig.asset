@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ed2009826154e074b8f37676312aeca0, type: 3}
+  m_Name: JellyfishConfig
+  m_EditorClassIdentifier: AlDana.Runtime::AlDana.JellyfishConfig
+  sourcePath: Tools/data/creatures/jellyfish.json
+  sourceHash: 750c32a9144e
+  spec:
+    id: jellyfish
+    rig: jellyfish
+    zone: middle,deep
+    onTouch: sting
+    behaviour: bob up and down around the home tile while drifting left and right
+      within driftX at driftSpeed; a touch stings once, then the diver is invulnerable
+      for 1 s
+    bobAmplitude: 1.5
+    bobPeriod: 3
+    driftRange: 3
+    driftSpeed: 0.5
+    stingFraction: 0.2
+    knockback: 2
+    invulnerability: 1
+    hitboxFraction: 0.7
+    tentacleSwayDeg: 10
+    tentacleHz: 0.9
+    bellPulse: 0.04
+    sfxSting: sfx_hazard_jellyfish_sting

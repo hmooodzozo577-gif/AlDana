@@ -1,0 +1,97 @@
+{
+  "id": "sea",
+  "name": "The Pearl Banks",
+  "boat": {
+    "x": 18.0,
+    "ladderX": 20.0,
+    "note": "ladderX = boat.x + loc_ladder.x of prop_dhow (2.0 u)"
+  },
+  "music": {
+    "dive": "mus_dive",
+    "boat": "mus_boat"
+  },
+  "ambience": {
+    "surface": "amb_surface",
+    "underwater": "amb_underwater"
+  },
+  "parallax": [
+    {
+      "layer": "bg_sky",
+      "factor": 0.0
+    },
+    {
+      "layer": "bg_coast",
+      "factor": 0.1
+    },
+    {
+      "layer": "bg_far",
+      "factor": 0.2
+    },
+    {
+      "layer": "bg_mid",
+      "factor": 0.45
+    },
+    {
+      "layer": "fg_near",
+      "factor": 1.15
+    }
+  ],
+  "jellyfish": [
+    {
+      "tile": [
+        33,
+        15
+      ],
+      "driftX": 3.0
+    },
+    {
+      "tile": [
+        41,
+        19
+      ],
+      "driftX": 3.0
+    },
+    {
+      "tile": [
+        45,
+        27
+      ],
+      "driftX": 2.5
+    },
+    {
+      "tile": [
+        54,
+        22
+      ],
+      "driftX": 2.0
+    }
+  ],
+  "sharks": [
+    {
+      "tile": [
+        46,
+        29
+      ],
+      "waypoints": [
+        [
+          41,
+          28
+        ],
+        [
+          51,
+          27
+        ]
+      ]
+    }
+  ],
+  "cameraBounds": {
+    "min": [
+      0,
+      -40
+    ],
+    "max": [
+      64,
+      6
+    ]
+  }
+}

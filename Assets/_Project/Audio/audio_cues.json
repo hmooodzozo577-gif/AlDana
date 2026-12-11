@@ -1,0 +1,568 @@
+{
+ "generator": "Tools/audio/render_audio.py",
+ "sampleRate": 44100,
+ "cues": [
+  {
+   "group": "Ambience",
+   "mixerGroup": "Ambience",
+   "loop": false,
+   "volume": 0.3548,
+   "priority": 8,
+   "pitchJitter": 0.0,
+   "underwaterFiltered": true,
+   "source": "DesignHandoff/P5/handoff/specs/audio/amb_surface.json",
+   "id": "amb_surface",
+   "files": [
+    "Assets/_Project/Audio/Ambience/amb_surface.wav"
+   ]
+  },
+  {
+   "group": "Ambience",
+   "mixerGroup": "Ambience",
+   "loop": false,
+   "volume": 0.3548,
+   "priority": 8,
+   "pitchJitter": 0.0,
+   "underwaterFiltered": true,
+   "source": "DesignHandoff/P5/handoff/specs/audio/amb_underwater.json",
+   "id": "amb_underwater",
+   "files": [
+    "Assets/_Project/Audio/Ambience/amb_underwater.wav"
+   ]
+  },
+  {
+   "group": "Music",
+   "mixerGroup": "Music",
+   "loop": true,
+   "volume": 0.5012,
+   "priority": 0,
+   "pitchJitter": 0.0,
+   "underwaterFiltered": false,
+   "source": "DesignHandoff/P5/handoff/specs/audio/mus_boat.json",
+   "id": "mus_boat",
+   "files": [
+    "Assets/_Project/Audio/Music/mus_boat.wav"
+   ]
+  },
+  {
+   "group": "Music",
+   "mixerGroup": "Music",
+   "loop": true,
+   "volume": 0.5012,
+   "priority": 0,
+   "pitchJitter": 0.0,
+   "underwaterFiltered": false,
+   "source": "DesignHandoff/P5/handoff/specs/audio/mus_dive.json",
+   "id": "mus_dive_calm",
+   "files": [
+    "Assets/_Project/Audio/Music/mus_dive_calm.wav"
+   ]
+  },
+  {
+   "group": "Music",
+   "mixerGroup": "Music",
+   "loop": true,
+   "volume": 0.5012,
+   "priority": 0,
+   "pitchJitter": 0.0,
+   "underwaterFiltered": false,
+   "source": "DesignHandoff/P5/handoff/specs/audio/mus_dive.json",
+   "id": "mus_dive_danger",
+   "files": [
+    "Assets/_Project/Audio/Music/mus_dive_danger.wav"
+   ]
+  },
+  {
+   "group": "Music",
+   "mixerGroup": "Music",
+   "loop": true,
+   "volume": 0.5012,
+   "priority": 0,
+   "pitchJitter": 0.0,
+   "underwaterFiltered": false,
+   "source": "DesignHandoff/P5/handoff/specs/audio/mus_menu.json",
+   "id": "mus_menu",
+   "files": [
+    "Assets/_Project/Audio/Music/mus_menu.wav"
+   ]
+  },
+  {
+   "group": "Music",
+   "mixerGroup": "Music",
+   "loop": false,
+   "volume": 0.5012,
+   "priority": 0,
+   "pitchJitter": 0.0,
+   "underwaterFiltered": false,
+   "source": "DesignHandoff/P5/handoff/specs/audio/mus_sting_gameover.json",
+   "id": "mus_sting_gameover",
+   "files": [
+    "Assets/_Project/Audio/Music/mus_sting_gameover.wav"
+   ]
+  },
+  {
+   "group": "Music",
+   "mixerGroup": "Music",
+   "loop": false,
+   "volume": 0.3548,
+   "priority": 0,
+   "pitchJitter": 0.0,
+   "underwaterFiltered": false,
+   "source": "DesignHandoff/P5/handoff/specs/audio/mus_sting_upgrade.json",
+   "id": "mus_sting_upgrade",
+   "files": [
+    "Assets/_Project/Audio/Music/mus_sting_upgrade.wav"
+   ]
+  },
+  {
+   "group": "Music",
+   "mixerGroup": "Music",
+   "loop": false,
+   "volume": 0.5012,
+   "priority": 0,
+   "pitchJitter": 0.0,
+   "underwaterFiltered": false,
+   "source": "DesignHandoff/P5/handoff/specs/audio/mus_sting_victory.json",
+   "id": "mus_sting_victory",
+   "files": [
+    "Assets/_Project/Audio/Music/mus_sting_victory.wav"
+   ]
+  },
+  {
+   "group": "UI",
+   "mixerGroup": "UI",
+   "loop": false,
+   "volume": 0.3548,
+   "priority": 32,
+   "pitchJitter": 0.0,
+   "underwaterFiltered": false,
+   "source": "DesignHandoff/P5/handoff/specs/audio/sfx_boat_cannot_afford.json",
+   "id": "sfx_boat_cannot_afford",
+   "files": [
+    "Assets/_Project/Audio/SFX/sfx_boat_cannot_afford.wav"
+   ]
+  },
+  {
+   "group": "UI",
+   "mixerGroup": "UI",
+   "loop": false,
+   "volume": 0.3162,
+   "priority": 32,
+   "pitchJitter": 0.0,
+   "underwaterFiltered": false,
+   "source": "DesignHandoff/P5/handoff/specs/audio/sfx_boat_coin_tick.json",
+   "id": "sfx_boat_coin_tick",
+   "files": [
+    "Assets/_Project/Audio/SFX/sfx_boat_coin_tick_1.wav",
+    "Assets/_Project/Audio/SFX/sfx_boat_coin_tick_2.wav",
+    "Assets/_Project/Audio/SFX/sfx_boat_coin_tick_3.wav"
+   ]
+  },
+  {
+   "group": "UI",
+   "mixerGroup": "UI",
+   "loop": false,
+   "volume": 0.4467,
+   "priority": 32,
+   "pitchJitter": 0.0,
+   "underwaterFiltered": false,
+   "source": "DesignHandoff/P5/handoff/specs/audio/sfx_boat_purchase.json",
+   "id": "sfx_boat_purchase",
+   "files": [
+    "Assets/_Project/Audio/SFX/sfx_boat_purchase.wav"
+   ]
+  },
+  {
+   "group": "SFX",
+   "mixerGroup": "Diver",
+   "loop": false,
+   "volume": 0.4467,
+   "priority": 64,
+   "pitchJitter": 0.0,
+   "underwaterFiltered": false,
+   "source": "DesignHandoff/P5/handoff/specs/audio/sfx_boat_rope_pull.json",
+   "id": "sfx_boat_rope_pull",
+   "files": [
+    "Assets/_Project/Audio/SFX/sfx_boat_rope_pull_1.wav",
+    "Assets/_Project/Audio/SFX/sfx_boat_rope_pull_2.wav"
+   ]
+  },
+  {
+   "group": "SFX",
+   "mixerGroup": "Warnings",
+   "loop": false,
+   "volume": 0.7079,
+   "priority": 16,
+   "pitchJitter": 0.0,
+   "underwaterFiltered": false,
+   "source": "DesignHandoff/P5/handoff/specs/audio/sfx_diver_faint.json",
+   "id": "sfx_diver_faint",
+   "files": [
+    "Assets/_Project/Audio/SFX/sfx_diver_faint.wav"
+   ]
+  },
+  {
+   "group": "SFX",
+   "mixerGroup": "Diver",
+   "loop": false,
+   "volume": 0.4467,
+   "priority": 64,
+   "pitchJitter": 0.0,
+   "underwaterFiltered": false,
+   "source": "DesignHandoff/P5/handoff/specs/audio/sfx_diver_gasp.json",
+   "id": "sfx_diver_gasp",
+   "files": [
+    "Assets/_Project/Audio/SFX/sfx_diver_gasp_1.wav",
+    "Assets/_Project/Audio/SFX/sfx_diver_gasp_2.wav"
+   ]
+  },
+  {
+   "group": "SFX",
+   "mixerGroup": "Warnings",
+   "loop": true,
+   "volume": 0.7079,
+   "priority": 16,
+   "pitchJitter": 0.0,
+   "underwaterFiltered": false,
+   "source": "DesignHandoff/P5/handoff/specs/audio/sfx_diver_heartbeat.json",
+   "id": "sfx_diver_heartbeat",
+   "files": [
+    "Assets/_Project/Audio/SFX/sfx_diver_heartbeat.wav"
+   ]
+  },
+  {
+   "group": "SFX",
+   "mixerGroup": "Diver",
+   "loop": false,
+   "volume": 0.4467,
+   "priority": 64,
+   "pitchJitter": 0.0,
+   "underwaterFiltered": false,
+   "source": "DesignHandoff/P5/handoff/specs/audio/sfx_diver_kick.json",
+   "id": "sfx_diver_kick",
+   "files": [
+    "Assets/_Project/Audio/SFX/sfx_diver_kick_1.wav",
+    "Assets/_Project/Audio/SFX/sfx_diver_kick_2.wav"
+   ]
+  },
+  {
+   "group": "SFX",
+   "mixerGroup": "Diver",
+   "loop": false,
+   "volume": 0.5623,
+   "priority": 64,
+   "pitchJitter": 0.0,
+   "underwaterFiltered": false,
+   "source": "DesignHandoff/P5/handoff/specs/audio/sfx_diver_splash_in.json",
+   "id": "sfx_diver_splash_in",
+   "files": [
+    "Assets/_Project/Audio/SFX/sfx_diver_splash_in_1.wav",
+    "Assets/_Project/Audio/SFX/sfx_diver_splash_in_2.wav"
+   ]
+  },
+  {
+   "group": "SFX",
+   "mixerGroup": "Diver",
+   "loop": false,
+   "volume": 0.5623,
+   "priority": 64,
+   "pitchJitter": 0.0,
+   "underwaterFiltered": false,
+   "source": "DesignHandoff/P5/handoff/specs/audio/sfx_diver_splash_out.json",
+   "id": "sfx_diver_splash_out",
+   "files": [
+    "Assets/_Project/Audio/SFX/sfx_diver_splash_out_1.wav",
+    "Assets/_Project/Audio/SFX/sfx_diver_splash_out_2.wav"
+   ]
+  },
+  {
+   "group": "SFX",
+   "mixerGroup": "Diver",
+   "loop": false,
+   "volume": 0.2818,
+   "priority": 64,
+   "pitchJitter": 0.0,
+   "underwaterFiltered": false,
+   "source": "DesignHandoff/P5/handoff/specs/audio/sfx_diver_stroke.json",
+   "id": "sfx_diver_stroke",
+   "files": [
+    "Assets/_Project/Audio/SFX/sfx_diver_stroke_1.wav",
+    "Assets/_Project/Audio/SFX/sfx_diver_stroke_2.wav",
+    "Assets/_Project/Audio/SFX/sfx_diver_stroke_3.wav"
+   ]
+  },
+  {
+   "group": "SFX",
+   "mixerGroup": "Warnings",
+   "loop": false,
+   "volume": 0.7943,
+   "priority": 16,
+   "pitchJitter": 0.0,
+   "underwaterFiltered": false,
+   "source": "DesignHandoff/P5/handoff/specs/audio/sfx_hazard_jellyfish_sting.json",
+   "id": "sfx_hazard_jellyfish_sting",
+   "files": [
+    "Assets/_Project/Audio/SFX/sfx_hazard_jellyfish_sting_1.wav",
+    "Assets/_Project/Audio/SFX/sfx_hazard_jellyfish_sting_2.wav"
+   ]
+  },
+  {
+   "group": "SFX",
+   "mixerGroup": "Warnings",
+   "loop": false,
+   "volume": 0.8913,
+   "priority": 16,
+   "pitchJitter": 0.0,
+   "underwaterFiltered": false,
+   "source": "DesignHandoff/P5/handoff/specs/audio/sfx_hazard_shark_bite.json",
+   "id": "sfx_hazard_shark_bite",
+   "files": [
+    "Assets/_Project/Audio/SFX/sfx_hazard_shark_bite.wav"
+   ]
+  },
+  {
+   "group": "SFX",
+   "mixerGroup": "Warnings",
+   "loop": true,
+   "volume": 0.7079,
+   "priority": 16,
+   "pitchJitter": 0.0,
+   "underwaterFiltered": false,
+   "source": "DesignHandoff/P5/handoff/specs/audio/sfx_hazard_shark_chase.json",
+   "id": "sfx_hazard_shark_chase",
+   "files": [
+    "Assets/_Project/Audio/SFX/sfx_hazard_shark_chase.wav"
+   ]
+  },
+  {
+   "group": "SFX",
+   "mixerGroup": "Warnings",
+   "loop": false,
+   "volume": 1.0,
+   "priority": 16,
+   "pitchJitter": 0.0,
+   "underwaterFiltered": false,
+   "source": "DesignHandoff/P5/handoff/specs/audio/sfx_hazard_shark_warning.json",
+   "id": "sfx_hazard_shark_warning",
+   "files": [
+    "Assets/_Project/Audio/SFX/sfx_hazard_shark_warning.wav"
+   ]
+  },
+  {
+   "group": "UI",
+   "mixerGroup": "UI",
+   "loop": false,
+   "volume": 0.3162,
+   "priority": 32,
+   "pitchJitter": 0.0,
+   "underwaterFiltered": false,
+   "source": "DesignHandoff/P5/handoff/specs/audio/sfx_ui_back.json",
+   "id": "sfx_ui_back",
+   "files": [
+    "Assets/_Project/Audio/SFX/sfx_ui_back.wav"
+   ]
+  },
+  {
+   "group": "UI",
+   "mixerGroup": "UI",
+   "loop": false,
+   "volume": 0.3162,
+   "priority": 32,
+   "pitchJitter": 0.0,
+   "underwaterFiltered": false,
+   "source": "DesignHandoff/P5/handoff/specs/audio/sfx_ui_confirm.json",
+   "id": "sfx_ui_confirm",
+   "files": [
+    "Assets/_Project/Audio/SFX/sfx_ui_confirm.wav"
+   ]
+  },
+  {
+   "group": "UI",
+   "mixerGroup": "UI",
+   "loop": false,
+   "volume": 0.1995,
+   "priority": 32,
+   "pitchJitter": 0.0,
+   "underwaterFiltered": false,
+   "source": "DesignHandoff/P5/handoff/specs/audio/sfx_ui_move.json",
+   "id": "sfx_ui_move",
+   "files": [
+    "Assets/_Project/Audio/SFX/sfx_ui_move.wav"
+   ]
+  },
+  {
+   "group": "UI",
+   "mixerGroup": "UI",
+   "loop": false,
+   "volume": 0.3162,
+   "priority": 32,
+   "pitchJitter": 0.0,
+   "underwaterFiltered": false,
+   "source": "DesignHandoff/P5/handoff/specs/audio/sfx_ui_pause.json",
+   "id": "sfx_ui_pause",
+   "files": [
+    "Assets/_Project/Audio/SFX/sfx_ui_pause.wav"
+   ]
+  },
+  {
+   "group": "UI",
+   "mixerGroup": "UI",
+   "loop": false,
+   "volume": 0.2512,
+   "priority": 32,
+   "pitchJitter": 0.0,
+   "underwaterFiltered": false,
+   "source": "DesignHandoff/P5/handoff/specs/audio/sfx_ui_toast.json",
+   "id": "sfx_ui_toast",
+   "files": [
+    "Assets/_Project/Audio/SFX/sfx_ui_toast.wav"
+   ]
+  },
+  {
+   "group": "SFX",
+   "mixerGroup": "Pickups",
+   "loop": false,
+   "volume": 0.5012,
+   "priority": 24,
+   "pitchJitter": 0.0,
+   "underwaterFiltered": false,
+   "source": "DesignHandoff/P5/handoff/specs/audio/sfx_world_basket_full.json",
+   "id": "sfx_world_basket_full",
+   "files": [
+    "Assets/_Project/Audio/SFX/sfx_world_basket_full.wav"
+   ]
+  },
+  {
+   "group": "SFX",
+   "mixerGroup": "World",
+   "loop": false,
+   "volume": 0.5012,
+   "priority": 96,
+   "pitchJitter": 0.0,
+   "underwaterFiltered": true,
+   "source": "DesignHandoff/P5/handoff/specs/audio/sfx_world_clam_open.json",
+   "id": "sfx_world_clam_open",
+   "files": [
+    "Assets/_Project/Audio/SFX/sfx_world_clam_open.wav"
+   ]
+  },
+  {
+   "group": "SFX",
+   "mixerGroup": "Pickups",
+   "loop": false,
+   "volume": 0.7079,
+   "priority": 24,
+   "pitchJitter": 0.0,
+   "underwaterFiltered": false,
+   "source": "DesignHandoff/P5/handoff/specs/audio/sfx_world_dana_shimmer.json",
+   "id": "sfx_world_dana_shimmer",
+   "files": [
+    "Assets/_Project/Audio/SFX/sfx_world_dana_shimmer.wav"
+   ]
+  },
+  {
+   "group": "SFX",
+   "mixerGroup": "World",
+   "loop": false,
+   "volume": 0.3548,
+   "priority": 96,
+   "pitchJitter": 0.0,
+   "underwaterFiltered": true,
+   "source": "DesignHandoff/P5/handoff/specs/audio/sfx_world_empty.json",
+   "id": "sfx_world_empty",
+   "files": [
+    "Assets/_Project/Audio/SFX/sfx_world_empty_1.wav",
+    "Assets/_Project/Audio/SFX/sfx_world_empty_2.wav"
+   ]
+  },
+  {
+   "group": "SFX",
+   "mixerGroup": "World",
+   "loop": false,
+   "volume": 0.3981,
+   "priority": 96,
+   "pitchJitter": 0.0,
+   "underwaterFiltered": true,
+   "source": "DesignHandoff/P5/handoff/specs/audio/sfx_world_oyster_open.json",
+   "id": "sfx_world_oyster_open",
+   "files": [
+    "Assets/_Project/Audio/SFX/sfx_world_oyster_open_1.wav",
+    "Assets/_Project/Audio/SFX/sfx_world_oyster_open_2.wav",
+    "Assets/_Project/Audio/SFX/sfx_world_oyster_open_3.wav"
+   ]
+  },
+  {
+   "group": "SFX",
+   "mixerGroup": "Pickups",
+   "loop": false,
+   "volume": 0.5623,
+   "priority": 24,
+   "pitchJitter": 0.0,
+   "underwaterFiltered": false,
+   "source": "DesignHandoff/P5/handoff/specs/audio/sfx_world_pearl_large.json",
+   "id": "sfx_world_pearl_large",
+   "files": [
+    "Assets/_Project/Audio/SFX/sfx_world_pearl_large_1.wav",
+    "Assets/_Project/Audio/SFX/sfx_world_pearl_large_2.wav"
+   ]
+  },
+  {
+   "group": "SFX",
+   "mixerGroup": "Pickups",
+   "loop": false,
+   "volume": 0.631,
+   "priority": 24,
+   "pitchJitter": 0.0,
+   "underwaterFiltered": false,
+   "source": "DesignHandoff/P5/handoff/specs/audio/sfx_world_pearl_rare.json",
+   "id": "sfx_world_pearl_rare",
+   "files": [
+    "Assets/_Project/Audio/SFX/sfx_world_pearl_rare_1.wav",
+    "Assets/_Project/Audio/SFX/sfx_world_pearl_rare_2.wav"
+   ]
+  },
+  {
+   "group": "SFX",
+   "mixerGroup": "Pickups",
+   "loop": false,
+   "volume": 0.5623,
+   "priority": 24,
+   "pitchJitter": 0.0,
+   "underwaterFiltered": false,
+   "source": "DesignHandoff/P5/handoff/specs/audio/sfx_world_pearl_small.json",
+   "id": "sfx_world_pearl_small",
+   "files": [
+    "Assets/_Project/Audio/SFX/sfx_world_pearl_small_1.wav",
+    "Assets/_Project/Audio/SFX/sfx_world_pearl_small_2.wav"
+   ]
+  },
+  {
+   "group": "SFX",
+   "mixerGroup": "World",
+   "loop": true,
+   "volume": 0.3162,
+   "priority": 96,
+   "pitchJitter": 0.0,
+   "underwaterFiltered": true,
+   "source": "DesignHandoff/P5/handoff/specs/audio/sfx_world_vent_bubbling.json",
+   "id": "sfx_world_vent_bubbling",
+   "files": [
+    "Assets/_Project/Audio/SFX/sfx_world_vent_bubbling.wav"
+   ]
+  },
+  {
+   "group": "SFX",
+   "mixerGroup": "Pickups",
+   "loop": false,
+   "volume": 0.5623,
+   "priority": 24,
+   "pitchJitter": 0.0,
+   "underwaterFiltered": false,
+   "source": "DesignHandoff/P5/handoff/specs/audio/sfx_world_vent_burst.json",
+   "id": "sfx_world_vent_burst",
+   "files": [
+    "Assets/_Project/Audio/SFX/sfx_world_vent_burst.wav"
+   ]
+  }
+ ]
+}

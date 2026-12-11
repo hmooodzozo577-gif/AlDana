@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 79eb1b3392614e740bfb90666d503993, type: 3}
+  m_Name: VfxLibrary
+  m_EditorClassIdentifier: AlDana.Runtime::AlDana.VfxLibrary
+  entries:
+  - id: vfx_amb_motes
+    prefab: {fileID: 322303218064600663, guid: 69a747b865aca134380cd45033ae221b, type: 3}
+    loop: 1
+  - id: vfx_amb_plankton
+    prefab: {fileID: 1142916354187174246, guid: 69a0083f093c4bb4589b9a3a18d2055b, type: 3}
+    loop: 1
+  - id: vfx_breath_bubbles
+    prefab: {fileID: 2871716061041689304, guid: a48f34ac38d1597488d074b15db18c98, type: 3}
+    loop: 1
+  - id: vfx_coin_burst
+    prefab: {fileID: 9036973301460047738, guid: 8e73fd16764ca704d8007532deaa5880, type: 3}
+    loop: 0
+  - id: vfx_dana_glow
+    prefab: {fileID: 8159766309515556525, guid: 31e551714ce7f90499c44a231a397852, type: 3}
+    loop: 1
+  - id: vfx_dana_rays
+    prefab: {fileID: 75753114797037201, guid: ef2a6411c2b643040b9fe921a28d0089, type: 3}
+    loop: 0
+  - id: vfx_kick_bubbles
+    prefab: {fileID: 9035885941259864138, guid: 26e953e7ed46cb34d91c45820ed9c6a1, type: 3}
+    loop: 0
+  - id: vfx_oyster_open
+    prefab: {fileID: 682693736212086140, guid: f909efae0e5144e4eae13d0a8219a3f4, type: 3}
+    loop: 0
+  - id: vfx_pearl_sparkle_large
+    prefab: {fileID: 6440973928865663404, guid: 4fae9d752c117cb4999263c0a78b8de5, type: 3}
+    loop: 0
+  - id: vfx_pearl_sparkle_rare
+    prefab: {fileID: 1501967227325089027, guid: 16b5259f12bd9e9458a51651702de222, type: 3}
+    loop: 0
+  - id: vfx_pearl_sparkle_small
+    prefab: {fileID: 3831130162438728862, guid: 6bcba47842162a54e98d65ab1562c680, type: 3}
+    loop: 0
+  - id: vfx_shark_warning
+    prefab: {fileID: 804488318683838169, guid: f29d3b346d49a1e469d7abfcc334fca5, type: 3}
+    loop: 0
+  - id: vfx_splash_in
+    prefab: {fileID: 6644036706184479991, guid: d31c436a4b26bca4ca27dbd883cb409f, type: 3}
+    loop: 0
+  - id: vfx_splash_out
+    prefab: {fileID: 5930585576096393870, guid: 98d6b4e78d1d71246a2215daa0568ee2, type: 3}
+    loop: 0
+  - id: vfx_sting
+    prefab: {fileID: 721022446446674437, guid: 1e8a1afe40d0fac4b99b19995609eeca, type: 3}
+    loop: 0
+  - id: vfx_vent_burst
+    prefab: {fileID: 6349459005926961193, guid: 0e5a851c308a7aa4c995ee4007b2b001, type: 3}
+    loop: 0
+  - id: vfx_vent_column
+    prefab: {fileID: 6871512439005632967, guid: 70f4edbb5faeb0c4c9dc658dc05a7df8, type: 3}
+    loop: 1

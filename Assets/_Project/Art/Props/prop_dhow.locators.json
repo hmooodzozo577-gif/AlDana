@@ -1,0 +1,26 @@
+{
+ "source": "DesignHandoff/P3/handoff/art/props/prop_dhow.svg",
+ "unitsPerPixel": 0.01,
+ "locators": {
+  "loc_rope": [
+   1.5,
+   0.78
+  ],
+  "loc_ladder": [
+   2.0,
+   -0.0
+  ],
+  "loc_captain": [
+   -3.0,
+   1.12
+  ],
+  "loc_saib": [
+   1.2,
+   0.74
+  ],
+  "loc_tawwash": [
+   -1.5,
+   0.7
+  ]
+ }
+}

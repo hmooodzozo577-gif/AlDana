@@ -1,0 +1,62 @@
+{
+ "rig": "jellyfish",
+ "source": "jellyfish.svg",
+ "ppu": 200,
+ "canvas": [
+  1.5,
+  2.4
+ ],
+ "parts": [
+  {
+   "name": "tentacle_1",
+   "parent": "bell",
+   "pivot": [
+    -0.26,
+    -0.06
+   ],
+   "z": 1,
+   "sprite": "jellyfish_tentacle_1"
+  },
+  {
+   "name": "tentacle_2",
+   "parent": "bell",
+   "pivot": [
+    -0.1,
+    -0.08
+   ],
+   "z": 1,
+   "sprite": "jellyfish_tentacle_2"
+  },
+  {
+   "name": "tentacle_3",
+   "parent": "bell",
+   "pivot": [
+    0.1,
+    -0.08
+   ],
+   "z": 1,
+   "sprite": "jellyfish_tentacle_3"
+  },
+  {
+   "name": "tentacle_4",
+   "parent": "bell",
+   "pivot": [
+    0.26,
+    -0.06
+   ],
+   "z": 1,
+   "sprite": "jellyfish_tentacle_4"
+  },
+  {
+   "name": "bell",
+   "parent": "",
+   "pivot": [
+    0.0,
+    -0.0
+   ],
+   "z": 2,
+   "sprite": "jellyfish_bell"
+  }
+ ],
+ "locators": []
+}

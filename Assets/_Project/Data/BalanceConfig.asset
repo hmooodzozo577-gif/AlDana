@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 248be335031d2ff44af0b60f53dff9c6, type: 3}
+  m_Name: BalanceConfig
+  m_EditorClassIdentifier: AlDana.Runtime::AlDana.BalanceConfig
+  sourcePath: Tools/data/balance.json
+  sourceHash: 9ca12c42b4d6
+  balance:
+    version: 1
+    movement:
+      swimSpeed: 4
+      acceleration: 12
+      linearDamping: 3
+      maxTiltDeg: 35
+    kick:
+      speedMultiplier: 1.8
+      duration: 0.4
+      breathCost: 1.5
+      cooldown: 1.2
+    breath:
+      baseSeconds: 32.5
+      drainPerSecond: 1
+      multShallows: 1
+      multMiddle: 1.5
+      multDeep: 2
+      surfaceRefillFraction: 0.4
+      warningFraction: 0.25
+      surfaceBand: 0.3
+    zones:
+      metresPerUnit: 2
+      shallowsMaxDepth: 20
+      middleMaxDepth: 50
+      deepMaxDepth: 80
+    lives:
+      perRun: 3
+      invulnerabilityAfterFaint: 2
+      faintFade: 1
+    oysters:
+      openTime: 0.3
+      regrowTime: 60
+    pearls:
+      small: 10
+      large: 25
+      rare: 60
+    boat:
+      ladderRadius: 2
+      rearmDepth: 1.5
+      rearmDistance: 3
+      saleTickSeconds: 0.25
+    vent:
+      restoreFraction: 0.2
+      rest: 30
+    score:
+      perLifeLeft: 100
+      alDana: 500
+    sceneFade: 0.4

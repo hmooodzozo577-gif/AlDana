@@ -1,0 +1,421 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0dcc9eea3c4977448797d6daead1f5e, type: 3}
+  m_Name: AudioLibrary
+  m_EditorClassIdentifier: AlDana.Runtime::AlDana.AudioLibrary
+  cues:
+  - id: amb_surface
+    clips:
+    - {fileID: 8300000, guid: 3fbc1951d7c1f6245a2a4cfe1da9291e, type: 3}
+    group: 1
+    loop: 0
+    volume: 0.3548
+    priority: 8
+    pitchJitter: 0
+    mixerGroup: Ambience
+    underwaterFiltered: 1
+  - id: amb_underwater
+    clips:
+    - {fileID: 8300000, guid: 1131938005a74564a80f85bc12f1acb7, type: 3}
+    group: 1
+    loop: 0
+    volume: 0.3548
+    priority: 8
+    pitchJitter: 0
+    mixerGroup: Ambience
+    underwaterFiltered: 1
+  - id: mus_boat
+    clips:
+    - {fileID: 8300000, guid: f88216edcac5a9646ac61f3b5377d0b2, type: 3}
+    group: 0
+    loop: 1
+    volume: 0.5012
+    priority: 0
+    pitchJitter: 0
+    mixerGroup: Music
+    underwaterFiltered: 0
+  - id: mus_dive_calm
+    clips:
+    - {fileID: 8300000, guid: fb2bebd3abb07554bbdcd5c5effed093, type: 3}
+    group: 0
+    loop: 1
+    volume: 0.5012
+    priority: 0
+    pitchJitter: 0
+    mixerGroup: Music
+    underwaterFiltered: 0
+  - id: mus_dive_danger
+    clips:
+    - {fileID: 8300000, guid: a0e6ba7fa25858148b6aa92852965fd4, type: 3}
+    group: 0
+    loop: 1
+    volume: 0.5012
+    priority: 0
+    pitchJitter: 0
+    mixerGroup: Music
+    underwaterFiltered: 0
+  - id: mus_menu
+    clips:
+    - {fileID: 8300000, guid: 232c9163f1dc206438c3ede5e6e856ef, type: 3}
+    group: 0
+    loop: 1
+    volume: 0.5012
+    priority: 0
+    pitchJitter: 0
+    mixerGroup: Music
+    underwaterFiltered: 0
+  - id: mus_sting_gameover
+    clips:
+    - {fileID: 8300000, guid: d2ff487fbd60df64e88a1f4838f87d4e, type: 3}
+    group: 0
+    loop: 0
+    volume: 0.5012
+    priority: 0
+    pitchJitter: 0
+    mixerGroup: Music
+    underwaterFiltered: 0
+  - id: mus_sting_upgrade
+    clips:
+    - {fileID: 8300000, guid: f8dc7b7fb90f19e4cbbd5833e5641f64, type: 3}
+    group: 0
+    loop: 0
+    volume: 0.3548
+    priority: 0
+    pitchJitter: 0
+    mixerGroup: Music
+    underwaterFiltered: 0
+  - id: mus_sting_victory
+    clips:
+    - {fileID: 8300000, guid: ca156b7b5c52cee4a86350a97e1e1f3a, type: 3}
+    group: 0
+    loop: 0
+    volume: 0.5012
+    priority: 0
+    pitchJitter: 0
+    mixerGroup: Music
+    underwaterFiltered: 0
+  - id: sfx_boat_cannot_afford
+    clips:
+    - {fileID: 8300000, guid: f4c44ed5c6cab4347aa78b00168904fc, type: 3}
+    group: 3
+    loop: 0
+    volume: 0.3548
+    priority: 32
+    pitchJitter: 0
+    mixerGroup: UI
+    underwaterFiltered: 0
+  - id: sfx_boat_coin_tick
+    clips:
+    - {fileID: 8300000, guid: da46b7f2e4c352742926c0a195b58e7d, type: 3}
+    - {fileID: 8300000, guid: 1a7551b42b3a0b746a53a071a7048290, type: 3}
+    - {fileID: 8300000, guid: 35d69e5d81ff54545af6539646a72420, type: 3}
+    group: 3
+    loop: 0
+    volume: 0.3162
+    priority: 32
+    pitchJitter: 0
+    mixerGroup: UI
+    underwaterFiltered: 0
+  - id: sfx_boat_purchase
+    clips:
+    - {fileID: 8300000, guid: f6d3e1101d200374985d411a06e7bb88, type: 3}
+    group: 3
+    loop: 0
+    volume: 0.4467
+    priority: 32
+    pitchJitter: 0
+    mixerGroup: UI
+    underwaterFiltered: 0
+  - id: sfx_boat_rope_pull
+    clips:
+    - {fileID: 8300000, guid: c745e69a603175b48a77895fe5947286, type: 3}
+    - {fileID: 8300000, guid: 205922c6635a61b4aa74bb74d0d01417, type: 3}
+    group: 2
+    loop: 0
+    volume: 0.4467
+    priority: 64
+    pitchJitter: 0
+    mixerGroup: Diver
+    underwaterFiltered: 0
+  - id: sfx_diver_faint
+    clips:
+    - {fileID: 8300000, guid: 16e01a163b0bce9469ac06523a841bfd, type: 3}
+    group: 2
+    loop: 0
+    volume: 0.7079
+    priority: 16
+    pitchJitter: 0
+    mixerGroup: Warnings
+    underwaterFiltered: 0
+  - id: sfx_diver_gasp
+    clips:
+    - {fileID: 8300000, guid: b0ff0f79325fc6f45afc5c7343b52624, type: 3}
+    - {fileID: 8300000, guid: 71c1f72ec622dc4468689e14666e92ee, type: 3}
+    group: 2
+    loop: 0
+    volume: 0.4467
+    priority: 64
+    pitchJitter: 0
+    mixerGroup: Diver
+    underwaterFiltered: 0
+  - id: sfx_diver_heartbeat
+    clips:
+    - {fileID: 8300000, guid: a7ad2527a802fa843b5e90b27f2e1c8b, type: 3}
+    group: 2
+    loop: 1
+    volume: 0.7079
+    priority: 16
+    pitchJitter: 0
+    mixerGroup: Warnings
+    underwaterFiltered: 0
+  - id: sfx_diver_kick
+    clips:
+    - {fileID: 8300000, guid: 9aa6d1d94948dee46bd19c87d1d2125a, type: 3}
+    - {fileID: 8300000, guid: 1e9f2a8ec30d010478c367ed9c13c27f, type: 3}
+    group: 2
+    loop: 0
+    volume: 0.4467
+    priority: 64
+    pitchJitter: 0
+    mixerGroup: Diver
+    underwaterFiltered: 0
+  - id: sfx_diver_splash_in
+    clips:
+    - {fileID: 8300000, guid: fba59622139fb924889000ecb6b13628, type: 3}
+    - {fileID: 8300000, guid: af4ccebf7d424784499b9eec88ed2b89, type: 3}
+    group: 2
+    loop: 0
+    volume: 0.5623
+    priority: 64
+    pitchJitter: 0
+    mixerGroup: Diver
+    underwaterFiltered: 0
+  - id: sfx_diver_splash_out
+    clips:
+    - {fileID: 8300000, guid: 367994bed13891a45ac4f656a64b881d, type: 3}
+    - {fileID: 8300000, guid: a8a46524651062a4e93d9df0a4895393, type: 3}
+    group: 2
+    loop: 0
+    volume: 0.5623
+    priority: 64
+    pitchJitter: 0
+    mixerGroup: Diver
+    underwaterFiltered: 0
+  - id: sfx_diver_stroke
+    clips:
+    - {fileID: 8300000, guid: 5f74e174149067d468d9a68f6871981e, type: 3}
+    - {fileID: 8300000, guid: 290f166643e92044caba144ccb44a5ac, type: 3}
+    - {fileID: 8300000, guid: b6703561a88319644aad29179501d343, type: 3}
+    group: 2
+    loop: 0
+    volume: 0.2818
+    priority: 64
+    pitchJitter: 0
+    mixerGroup: Diver
+    underwaterFiltered: 0
+  - id: sfx_hazard_jellyfish_sting
+    clips:
+    - {fileID: 8300000, guid: 90b07a21f3b4ad347bdb82fba15f8820, type: 3}
+    - {fileID: 8300000, guid: 59459f2dba77f4047887af712cf61b0c, type: 3}
+    group: 2
+    loop: 0
+    volume: 0.7943
+    priority: 16
+    pitchJitter: 0
+    mixerGroup: Warnings
+    underwaterFiltered: 0
+  - id: sfx_hazard_shark_bite
+    clips:
+    - {fileID: 8300000, guid: faf16643faf5aad46acd969b9e419270, type: 3}
+    group: 2
+    loop: 0
+    volume: 0.8913
+    priority: 16
+    pitchJitter: 0
+    mixerGroup: Warnings
+    underwaterFiltered: 0
+  - id: sfx_hazard_shark_chase
+    clips:
+    - {fileID: 8300000, guid: ad0a42c1e83340048b74252cce03573d, type: 3}
+    group: 2
+    loop: 1
+    volume: 0.7079
+    priority: 16
+    pitchJitter: 0
+    mixerGroup: Warnings
+    underwaterFiltered: 0
+  - id: sfx_hazard_shark_warning
+    clips:
+    - {fileID: 8300000, guid: 130c0fdb9002c2d4ab8803b7aa357c49, type: 3}
+    group: 2
+    loop: 0
+    volume: 1
+    priority: 16
+    pitchJitter: 0
+    mixerGroup: Warnings
+    underwaterFiltered: 0
+  - id: sfx_ui_back
+    clips:
+    - {fileID: 8300000, guid: 0ce4a3b7bee744142a4b7a05a7389896, type: 3}
+    group: 3
+    loop: 0
+    volume: 0.3162
+    priority: 32
+    pitchJitter: 0
+    mixerGroup: UI
+    underwaterFiltered: 0
+  - id: sfx_ui_confirm
+    clips:
+    - {fileID: 8300000, guid: 7256c3626da30e646b195f9ab3f5a89f, type: 3}
+    group: 3
+    loop: 0
+    volume: 0.3162
+    priority: 32
+    pitchJitter: 0
+    mixerGroup: UI
+    underwaterFiltered: 0
+  - id: sfx_ui_move
+    clips:
+    - {fileID: 8300000, guid: 0fd35dfec13f86e44a0846ccb1d00b53, type: 3}
+    group: 3
+    loop: 0
+    volume: 0.1995
+    priority: 32
+    pitchJitter: 0
+    mixerGroup: UI
+    underwaterFiltered: 0
+  - id: sfx_ui_pause
+    clips:
+    - {fileID: 8300000, guid: 871e8be253058b3448ce071a94555799, type: 3}
+    group: 3
+    loop: 0
+    volume: 0.3162
+    priority: 32
+    pitchJitter: 0
+    mixerGroup: UI
+    underwaterFiltered: 0
+  - id: sfx_ui_toast
+    clips:
+    - {fileID: 8300000, guid: 0193c6ff7b600844b8f02991c836a4e3, type: 3}
+    group: 3
+    loop: 0
+    volume: 0.2512
+    priority: 32
+    pitchJitter: 0
+    mixerGroup: UI
+    underwaterFiltered: 0
+  - id: sfx_world_basket_full
+    clips:
+    - {fileID: 8300000, guid: 0c59e673e73b37744b5ed7be101bc0e1, type: 3}
+    group: 2
+    loop: 0
+    volume: 0.5012
+    priority: 24
+    pitchJitter: 0
+    mixerGroup: Pickups
+    underwaterFiltered: 0
+  - id: sfx_world_clam_open
+    clips:
+    - {fileID: 8300000, guid: 3e2f9175efacb604482dc45e91b2cc59, type: 3}
+    group: 2
+    loop: 0
+    volume: 0.5012
+    priority: 96
+    pitchJitter: 0
+    mixerGroup: World
+    underwaterFiltered: 1
+  - id: sfx_world_dana_shimmer
+    clips:
+    - {fileID: 8300000, guid: aebb374e70bd221438e7c6b8c83a1e9d, type: 3}
+    group: 2
+    loop: 0
+    volume: 0.7079
+    priority: 24
+    pitchJitter: 0
+    mixerGroup: Pickups
+    underwaterFiltered: 0
+  - id: sfx_world_empty
+    clips:
+    - {fileID: 8300000, guid: 43461af65710cd4499ad4c59b1885704, type: 3}
+    - {fileID: 8300000, guid: aaef21295fcfaea41927fc81112103d2, type: 3}
+    group: 2
+    loop: 0
+    volume: 0.3548
+    priority: 96
+    pitchJitter: 0
+    mixerGroup: World
+    underwaterFiltered: 1
+  - id: sfx_world_oyster_open
+    clips:
+    - {fileID: 8300000, guid: bfbd1a54b872aa947b66830922e5419a, type: 3}
+    - {fileID: 8300000, guid: 654d82e5bc0ca4740af9d52e4979cde9, type: 3}
+    - {fileID: 8300000, guid: e399b6f5bce00464c84a2ba103ceffaf, type: 3}
+    group: 2
+    loop: 0
+    volume: 0.3981
+    priority: 96
+    pitchJitter: 0
+    mixerGroup: World
+    underwaterFiltered: 1
+  - id: sfx_world_pearl_large
+    clips:
+    - {fileID: 8300000, guid: f2ba9cc91bf2e0e47ad3e33f72286d92, type: 3}
+    - {fileID: 8300000, guid: 4f710899d80d543449a84c1a4c79da9f, type: 3}
+    group: 2
+    loop: 0
+    volume: 0.5623
+    priority: 24
+    pitchJitter: 0
+    mixerGroup: Pickups
+    underwaterFiltered: 0
+  - id: sfx_world_pearl_rare
+    clips:
+    - {fileID: 8300000, guid: 59edbabd873083c4aa654a31dabd3c87, type: 3}
+    - {fileID: 8300000, guid: 33079e7be4bc5314a9f5836c6d8b23de, type: 3}
+    group: 2
+    loop: 0
+    volume: 0.631
+    priority: 24
+    pitchJitter: 0
+    mixerGroup: Pickups
+    underwaterFiltered: 0
+  - id: sfx_world_pearl_small
+    clips:
+    - {fileID: 8300000, guid: 15403e40b7f30ab428fb7c85f4fcf5e5, type: 3}
+    - {fileID: 8300000, guid: 321843fd96d845c41afa2bf81e35ffa7, type: 3}
+    group: 2
+    loop: 0
+    volume: 0.5623
+    priority: 24
+    pitchJitter: 0
+    mixerGroup: Pickups
+    underwaterFiltered: 0
+  - id: sfx_world_vent_bubbling
+    clips:
+    - {fileID: 8300000, guid: 08d881ff594d39c4aa18de29da856a5e, type: 3}
+    group: 2
+    loop: 1
+    volume: 0.3162
+    priority: 96
+    pitchJitter: 0
+    mixerGroup: World
+    underwaterFiltered: 1
+  - id: sfx_world_vent_burst
+    clips:
+    - {fileID: 8300000, guid: 1308a221a0de45b4b8915d05a95c3f50, type: 3}
+    group: 2
+    loop: 0
+    volume: 0.5623
+    priority: 24
+    pitchJitter: 0
+    mixerGroup: Pickups
+    underwaterFiltered: 0

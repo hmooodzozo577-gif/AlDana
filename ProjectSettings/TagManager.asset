@@ -1,0 +1,93 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags: []
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Seabed
+  - Diver
+  - Hazard
+  - WorldTrigger
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Sky
+    uniqueID: 800466647
+    locked: 0
+  - name: SkyFar
+    uniqueID: 822505699
+    locked: 0
+  - name: ParallaxFar
+    uniqueID: 548426159
+    locked: 0
+  - name: ParallaxMid
+    uniqueID: 1193262009
+    locked: 0
+  - name: LevelBack
+    uniqueID: 398179435
+    locked: 0
+  - name: Level
+    uniqueID: 1096112509
+    locked: 0
+  - name: Props
+    uniqueID: 1504818033
+    locked: 0
+  - name: DepthTint
+    uniqueID: 841714787
+    locked: 0
+  - name: Boat
+    uniqueID: 1133960731
+    locked: 0
+  - name: Pickups
+    uniqueID: 1679400675
+    locked: 0
+  - name: Creatures
+    uniqueID: 2111303313
+    locked: 0
+  - name: Player
+    uniqueID: 477166625
+    locked: 0
+  - name: VFX
+    uniqueID: 219262143
+    locked: 0
+  - name: WaterSurface
+    uniqueID: 838855259
+    locked: 0
+  - name: Foreground
+    uniqueID: 1500198625
+    locked: 0
+  - name: UI
+    uniqueID: 2079568635
+    locked: 0
+  m_RenderingLayers:
+  - Default

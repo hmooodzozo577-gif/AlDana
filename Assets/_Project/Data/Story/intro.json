@@ -1,0 +1,186 @@
+{
+  "id": "intro",
+  "skippable": true,
+  "music": "mus_boat",
+  "totalDuration": 23.0,
+  "panels": [
+    {
+      "id": "p01",
+      "art": "art/story/intro_01.svg",
+      "duration": 4.5,
+      "camera": {
+        "from": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "to": [
+          0.03,
+          0.0,
+          1.06
+        ],
+        "ease": "inOut"
+      },
+      "layers": [
+        {
+          "group": "bg",
+          "parallax": 0.3
+        },
+        {
+          "group": "chars",
+          "parallax": 1.0
+        },
+        {
+          "group": "fg",
+          "parallax": 1.4
+        }
+      ],
+      "text": "The pearling fleet leaves the coast at dawn.",
+      "transitionOut": "fade",
+      "textId": "story.intro.p01"
+    },
+    {
+      "id": "p02",
+      "art": "art/story/intro_02.svg",
+      "duration": 5.0,
+      "camera": {
+        "from": [
+          0.0,
+          0.0,
+          1.04
+        ],
+        "to": [
+          -0.02,
+          0.0,
+          1.0
+        ],
+        "ease": "inOut"
+      },
+      "layers": [
+        {
+          "group": "bg",
+          "parallax": 0.3
+        },
+        {
+          "group": "chars",
+          "parallax": 1.0
+        },
+        {
+          "group": "fg",
+          "parallax": 1.4
+        }
+      ],
+      "text": "Saad's first season, with the nokhada and the saib.",
+      "transitionOut": "fade",
+      "textId": "story.intro.p02"
+    },
+    {
+      "id": "p03",
+      "art": "art/story/intro_03.svg",
+      "duration": 5.0,
+      "camera": {
+        "from": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "to": [
+          0.0,
+          0.02,
+          1.1
+        ],
+        "ease": "inOut"
+      },
+      "layers": [
+        {
+          "group": "bg",
+          "parallax": 0.3
+        },
+        {
+          "group": "chars",
+          "parallax": 1.0
+        },
+        {
+          "group": "fg",
+          "parallax": 1.4
+        }
+      ],
+      "text": "Old divers tell of Al-Dana, glowing in the deep.",
+      "transitionOut": "fade",
+      "textId": "story.intro.p03"
+    },
+    {
+      "id": "p04",
+      "art": "art/story/intro_04.svg",
+      "duration": 4.5,
+      "camera": {
+        "from": [
+          0.0,
+          0.0,
+          1.08
+        ],
+        "to": [
+          0.02,
+          -0.02,
+          1.0
+        ],
+        "ease": "inOut"
+      },
+      "layers": [
+        {
+          "group": "bg",
+          "parallax": 0.3
+        },
+        {
+          "group": "chars",
+          "parallax": 1.0
+        },
+        {
+          "group": "fg",
+          "parallax": 1.4
+        }
+      ],
+      "text": "Saad fits his fattam. One breath. One sea.",
+      "transitionOut": "fade",
+      "textId": "story.intro.p04"
+    },
+    {
+      "id": "p05",
+      "art": "art/story/intro_05.svg",
+      "duration": 4.0,
+      "camera": {
+        "from": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "to": [
+          0.0,
+          0.0,
+          1.04
+        ],
+        "ease": "inOut"
+      },
+      "layers": [
+        {
+          "group": "bg",
+          "parallax": 0.3
+        },
+        {
+          "group": "chars",
+          "parallax": 1.0
+        },
+        {
+          "group": "fg",
+          "parallax": 1.4
+        }
+      ],
+      "text": "One breath. One sea. One legendary pearl.",
+      "transitionOut": "fade",
+      "textId": "story.intro.p05"
+    }
+  ],
+  "notes": "Text appears 0.4 s after the panel starts and fades with it; Skip with Space, Enter, Esc or the South button.",
+  "version": 2,
+  "textNote": "text is the English line; textId is the key in P7 specs/localization/strings.json (Arabic under \"ar\"). The art has no text, so both languages use the same panels."
+}

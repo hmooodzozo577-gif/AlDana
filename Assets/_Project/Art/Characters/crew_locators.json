@@ -1,0 +1,11 @@
+{
+ "source": "DesignHandoff/P2/handoff/art/characters/crew_*.svg",
+ "locators": {
+  "crew_saib_pull": {
+   "loc_rope": [
+    0.3899,
+    0.8291
+   ]
+  }
+ }
+}

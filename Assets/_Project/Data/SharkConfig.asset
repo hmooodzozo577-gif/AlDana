@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4c46c53c5afaa646ad51d71a3c049d0, type: 3}
+  m_Name: SharkConfig
+  m_EditorClassIdentifier: AlDana.Runtime::AlDana.SharkConfig
+  sourcePath: Tools/data/creatures/shark.json
+  sourceHash: 504e2fbc8233
+  spec:
+    id: shark
+    rig: shark
+    zone: deep
+    onTouch: faint
+    behaviour: 'patrol between waypoints; on notice: warning, then chase; after a
+      chase or a bite, return to the patrol'
+    patrolSpeed: 3
+    noticeRadius: 5
+    warning: 0.6
+    chaseSpeed: 5.5
+    chaseMax: 3
+    cooldown: 4
+    tailWagDeg: 12
+    tailHzPatrol: 1.6
+    tailHzChase: 3
+    jawOpenDeg: 20
+    sfxWarning: sfx_hazard_shark_warning
+    sfxChase: sfx_hazard_shark_chase
+    sfxBite: sfx_hazard_shark_bite
